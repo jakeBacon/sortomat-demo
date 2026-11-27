@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "sortomaten-webgl",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8765", "--bind", "127.0.0.1", "--directory", "Builds/WebGL"],
+      "port": 8765
+    },
+    {
+      "name": "sortomaten-lan",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8766", "--bind", "0.0.0.0", "--directory", "Builds/WebGL"],
+      "port": 8766
+    }
+  ]
+}
